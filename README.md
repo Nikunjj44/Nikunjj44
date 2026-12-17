@@ -14,9 +14,10 @@ I'm completing an **MSc in Artificial Intelligence at Nanyang Technological Univ
 
 ## Technical Interests
 
-- **Agentic workflows and multi-agent orchestration.** Stateful graphs, supervisor and specialist agent patterns, tool calling, MCP, and human-in-the-loop checkpoints.
+- **Agentic workflows and multi-agent orchestration.** Building LLM-powered and agentic applications from 0-to-1, covering architecture, stateful graphs, supervisor and specialist agent patterns, tool calling, MCP, and human-in-the-loop checkpoints.
 - **Retrieval-augmented generation.** Chunking, embeddings, vector search and grounding strategies that reduce hallucination without inflating context.
 - **LLM fine-tuning and evaluation.** How parameter-efficient methods trade quality against memory and compute, and how far automated judges can be trusted.
+- **End-to-end machine learning lifecycle.** Feature engineering and selection, model selection, experimentation, fine-tuning, deployment, monitoring and continuous improvement of production ML systems.
 - **Reliability in LLM systems.** Keeping calculations in code and using the model for reasoning and explanation, so outputs are reproducible and auditable.
 - **Efficient models.** Pruning, compact architectures and memory-aware inference, in both generative and vision models.
 
@@ -52,6 +53,8 @@ A controlled benchmark of LLM fine-tuning methods. The base model, data and task
 - An optional self-improving loop as an additional contender: failure analysis, targeted data generation, retraining and a regression gate, scored only on the held-out set.
 
 **Stack:** Hugging Face Transformers, PEFT, TRL, bitsandbytes, PyTorch
+
+[Repository](REPO_URL_CHAT_WITH_PDF) 
 
 ## Featured Projects
 
@@ -134,12 +137,12 @@ A content-based recommender over 4,800 TMDB movies, deployed on Streamlit Cloud.
 
 ## Education and Certifications
 
-- **MSc Artificial Intelligence**, Nanyang Technological University, Singapore · CGPA 4.5/5.0 · Aug 2025 – Jan 2027 (expected)
-- **BE Computer Engineering**, Thapar Institute of Engineering & Technology, India · CGPA 8.63/10 · 2018 – 2022
+- **MSc Artificial Intelligence**, Nanyang Technological University, Singapore · **CGPA 4.5/5.0** · Aug 2025 – Jan 2027 (expected)
+- **BE Computer Engineering**, Thapar Institute of Engineering & Technology, India · **CGPA 8.63/10** · 2018 – 2022
 - **Certifications:** IBM RAG and Agentic AI Specialisation · IBM Data Science Specialisation · HarvardX: Linear Models and Matrix Algebra
 
 ## Contact
 
-Open to **AI Engineer, ML Engineer, LLM Engineer and Agentic AI** roles. Available for full-time opportunities in **Singapore from January 2027**.
+Open to **AI Engineer, ML Engineer, Data Science, LLM Engineer and Agentic AI** roles. Available for full-time opportunities in **Singapore from January 2027**.
 
 [GitHub](https://github.com/Nikunjj44) · [LinkedIn](https://www.linkedin.com/in/nikunj-madan-79b8571b4/) · [Email](mailto:nmadan947@gmail.com)
