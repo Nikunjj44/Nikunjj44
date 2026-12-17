@@ -66,7 +66,7 @@ A conversational assistant that answers questions over technical and academic PD
 - **Result:** 82% answer relevance on an 80-question evaluation set.
 - **Stack:** LangChain, FAISS, OpenAI API, Streamlit
 
-[Repository](REPO_URL_CHAT_WITH_PDF) · [Live demo](DEMO_URL_CHAT_WITH_PDF)
+[Repository](https://github.com/Nikunjj44/chat_w_pdf) · [Live demo](DEMO_URL_CHAT_WITH_PDF)
 
 ### Dynamic Channel Pruning for Stable Diffusion
 Reduces the peak memory of the Stable Diffusion 1.5 U-Net while preserving image quality and generation speed.
