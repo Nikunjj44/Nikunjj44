@@ -54,8 +54,6 @@ A controlled benchmark of LLM fine-tuning methods. The base model, data and task
 
 **Stack:** Hugging Face Transformers, PEFT, TRL, bitsandbytes, PyTorch
 
-[Repository](REPO_URL_CHAT_WITH_PDF) 
-
 ## Featured Projects
 
 ### Chat with PDF: Conversational RAG
@@ -66,7 +64,7 @@ A conversational assistant that answers questions over technical and academic PD
 - **Result:** 82% answer relevance on an 80-question evaluation set.
 - **Stack:** LangChain, FAISS, OpenAI API, Streamlit
 
-[Repository](https://github.com/Nikunjj44/chat_w_pdf) · [Live demo](DEMO_URL_CHAT_WITH_PDF)
+[Repository](https://github.com/Nikunjj44/chat_w_pdf) · [Live demo](https://chat-with-pdf-files.streamlit.app)
 
 ### Dynamic Channel Pruning for Stable Diffusion
 Reduces the peak memory of the Stable Diffusion 1.5 U-Net while preserving image quality and generation speed.
@@ -76,7 +74,7 @@ Reduces the peak memory of the Stable Diffusion 1.5 U-Net while preserving image
 - **Result:** about 24% lower peak memory at the chosen setting, and a tunable 8–48% memory saving range at 0.98–1.00× baseline inference speed.
 - **Stack:** PyTorch, Diffusers
 
-[Repository](REPO_URL_CHANNEL_PRUNING)
+[Repository](https://github.com/Nikunjj44/Learned_Dynamic_Channel_Pruning)
 
 ### Lightweight Face Parsing
 Semantic segmentation of facial regions on CelebAMask-HQ under a strict budget of 1.82M parameters.
@@ -86,7 +84,7 @@ Semantic segmentation of facial regions on CelebAMask-HQ under a strict budget o
 - **Result:** 0.86 test F-measure.
 - **Stack:** PyTorch
 
-[Repository](REPO_URL_FACE_PARSING)
+[Repository](https://github.com/Nikunjj44/face_parsing_with_constraints)
 
 ### Movie Recommendation System
 A content-based recommender over 4,800 TMDB movies, deployed on Streamlit Cloud.
@@ -95,7 +93,7 @@ A content-based recommender over 4,800 TMDB movies, deployed on Streamlit Cloud.
 - **Result:** 87% Precision@15 and 82.5% NDCG@10.
 - **Stack:** Python, scikit-learn, Streamlit
 
-[Repository](REPO_URL_MOVIE_RECOMMENDER) · [Live demo](DEMO_URL_MOVIE_RECOMMENDER)
+[Repository](https://github.com/Nikunjj44/Movie_Recommendation_System) · [Live demo](https://movie-recommendation-system-nm.streamlit.app)
 
 ## Additional Projects
 
